@@ -5,6 +5,7 @@ st.set_page_config(
     page_icon="⚖️",
     layout="centered",
 )
+st.markdown('<meta name="google-site-verification" content="O3IhCJu0Q_oPmTRNmmE2AnEl1iuU_1ROvwE3BNfvsMI" />', unsafe_allow_html=True)
 
 # Tipo general orientativo de ITP para vivienda usada (%). Revisado en diciembre de 2026.
 ITP_CCAA = {
