@@ -50,12 +50,12 @@ DEPOSITOS = {
 
 # Pon aquí la URL completa de cada producto. Los botones vacíos no se muestran.
 ENLACES = {
-    "🏠 Subastas BOE Inmuebles España": "https://apify.com",
-    "🚗 Subastas BOE Vehículos y Flotas": "https://apify.com",
-    "🏗️ Subastas BOE Maquinaria y Bienes": "https://apify.com",
-    "🏛️ Licitaciones Públicas (PLACSP)": "https://apify.com",
-    "💶 Subvenciones y Ayudas (BDNS)": "https://apify.com",
-    "🛡️ API Fiscal España (DNI/CIF/IBAN)": "https://rapidapi.com",
+    "🏠 Subastas BOE Inmuebles España": "https://apify.com/furry_chital/subastas-boe-espana-inmuebles-y-precios",
+    "🚗 Subastas BOE Vehículos y Flotas": "https://apify.com/furry_chital/subastas-boe-vehiculos-espana-coches-furgonetas-y-flotas",
+    "🏗️ Subastas BOE Maquinaria y Bienes": "https://apify.com/furry_chital/subastas-boe-bienes-muebles-y-maquinaria-espana",
+    "🏛️ Licitaciones Públicas (PLACSP)": "https://apify.com/furry_chital/licitaciones-publicas-espana-contratos-del-estado-placsp",
+    "💶 Subvenciones y Ayudas (BDNS)": "https://apify.com/furry_chital/subvenciones-y-ayudas-publicas-espana-convocatorias-bdns",
+    "🛡️ API Fiscal España (DNI/CIF/IBAN)": "https://rapidapi.com/programed232/api/api-fiscal-y-bancaria-espana-dni-nie-cif-e-iban",
 }
 
 
