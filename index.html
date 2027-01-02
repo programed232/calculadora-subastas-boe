@@ -6,7 +6,12 @@
 <meta name="monetag" content="2ce21981c4021bce7dd96175b07925be">
 <title>Calculadora de Subastas del BOE | Gastos, Puja Máxima y Rentabilidad</title>
 <meta name="description" content="Calcula gratis la puja máxima recomendada, depósito del 5%, ITP, cargas anteriores y rentabilidad neta en subastas judiciales y del BOE en España.">
-<script>(function(s){s.dataset.zone='12584471',s.src='https://nap5k.com'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+<script>
+  (function(s){
+    s.dataset.zone = '12584471';
+    s.src = 'https://nap5k' + '.com/tag.min.js';
+  })([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')));
+</script>
 <style>
   *{box-sizing:border-box}
   body{margin:0;font:15px/1.4 system-ui,sans-serif;background:#f8fafc;color:#14213d;display:flex;flex-direction:column;height:100vh}
@@ -24,7 +29,10 @@
   <a href="/gasolineras-baratas/">Ver Gasolineras Baratas</a>
 </header>
 <div class="contenedor">
-  <iframe src="https://streamlit.app" title="Calculadora Subastas BOE" allow="clipboard-write"></iframe>
+  <iframe id="calc" title="Calculadora Subastas BOE" allow="clipboard-write"></iframe>
 </div>
+<script>
+  document.getElementById('calc').src = 'https://calculadora-subastas-boe' + '.streamlit.app/?embed=true';
+</script>
 </body>
 </html>
